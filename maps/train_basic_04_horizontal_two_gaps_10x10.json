@@ -1,0 +1,49 @@
+{
+  "format": "grid_world_map_v1",
+  "width": 10,
+  "height": 10,
+  "start": {
+    "x": 0,
+    "y": 0
+  },
+  "goal": {
+    "x": 9,
+    "y": 9
+  },
+  "obstacles": [
+    {
+      "x": 0,
+      "y": 4
+    },
+    {
+      "x": 1,
+      "y": 4
+    },
+    {
+      "x": 2,
+      "y": 4
+    },
+    {
+      "x": 4,
+      "y": 4
+    },
+    {
+      "x": 5,
+      "y": 4
+    },
+    {
+      "x": 6,
+      "y": 4
+    },
+    {
+      "x": 8,
+      "y": 4
+    },
+    {
+      "x": 9,
+      "y": 4
+    }
+  ],
+  "max_steps": 200,
+  "name": "train_basic_04_horizontal_two_gaps_10x10"
+}

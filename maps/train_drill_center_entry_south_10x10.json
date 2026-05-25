@@ -1,0 +1,45 @@
+{
+  "format": "grid_world_map_v1",
+  "width": 10,
+  "height": 10,
+  "start": {
+    "x": 0,
+    "y": 0
+  },
+  "goal": {
+    "x": 5,
+    "y": 5
+  },
+  "obstacles": [
+    {
+      "x": 4,
+      "y": 4
+    },
+    {
+      "x": 5,
+      "y": 4
+    },
+    {
+      "x": 6,
+      "y": 4
+    },
+    {
+      "x": 4,
+      "y": 5
+    },
+    {
+      "x": 6,
+      "y": 5
+    },
+    {
+      "x": 4,
+      "y": 6
+    },
+    {
+      "x": 6,
+      "y": 6
+    }
+  ],
+  "max_steps": 200,
+  "name": "train_drill_center_entry_south_10x10"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "pareto_position": 0,
+    "population_index": 0,
+    "navigation_performance": 1142.0537138154584,
+    "safety_cost": 2044.9976482343232,
+    "efficiency_cost": 245.18637333039143,
+    "complexity_cost": 0.005278730675787102
+  },
+  {
+    "pareto_position": 1,
+    "population_index": 4,
+    "navigation_performance": 1140.992834237356,
+    "safety_cost": 1957.1743051626893,
+    "efficiency_cost": 241.7472760086743,
+    "complexity_cost": 0.0
+  }
+]

@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+Run_Results_smoke/
+
+# Keep this repository focused on the final report artifacts.
+Run_Results/*
+!Run_Results/final_three_seed_manifest.json
+!Run_Results/20260525_194353_final_scalar_seed_1_bc936d83/
+!Run_Results/20260525_194353_final_scalar_seed_1_bc936d83/**
+!Run_Results/20260525_202907_final_scalar_seed_2_3b2ce851/
+!Run_Results/20260525_202907_final_scalar_seed_2_3b2ce851/**
+!Run_Results/20260525_211422_final_scalar_seed_3_25cbcd34/
+!Run_Results/20260525_211422_final_scalar_seed_3_25cbcd34/**
+!Run_Results/20260525_200503_final_moea_seed_1_1a4ceae8/
+!Run_Results/20260525_200503_final_moea_seed_1_1a4ceae8/**
+!Run_Results/20260525_205345_final_moea_seed_2_b6375930/
+!Run_Results/20260525_205345_final_moea_seed_2_b6375930/**
+!Run_Results/20260525_214105_final_moea_seed_3_7d739352/
+!Run_Results/20260525_214105_final_moea_seed_3_7d739352/**
+!Run_Results/20260525_153723_test_nsga2_moea_navigation_39c8476b/
+!Run_Results/20260525_153723_test_nsga2_moea_navigation_39c8476b/**
+!Run_Results/20260525_161200_test_nsga2_moea_navigation_ac14565d/
+!Run_Results/20260525_161200_test_nsga2_moea_navigation_ac14565d/**

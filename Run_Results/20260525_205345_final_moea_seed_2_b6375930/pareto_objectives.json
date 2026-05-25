@@ -1,0 +1,34 @@
+[
+  {
+    "pareto_position": 0,
+    "population_index": 0,
+    "navigation_performance": 1082.374606979563,
+    "safety_cost": 2846.1971448837826,
+    "efficiency_cost": 134869.0040428068,
+    "complexity_cost": 0.0
+  },
+  {
+    "pareto_position": 1,
+    "population_index": 1,
+    "navigation_performance": 1039.6257176450454,
+    "safety_cost": 3366.590222486358,
+    "efficiency_cost": 292.63742778356357,
+    "complexity_cost": 0.0
+  },
+  {
+    "pareto_position": 2,
+    "population_index": 2,
+    "navigation_performance": 1064.925065331694,
+    "safety_cost": 3047.2133179833813,
+    "efficiency_cost": 429.7289743574227,
+    "complexity_cost": 0.0
+  },
+  {
+    "pareto_position": 3,
+    "population_index": 7,
+    "navigation_performance": 1066.2378615672355,
+    "safety_cost": 2774.4206582583397,
+    "efficiency_cost": 141961331.2034939,
+    "complexity_cost": 0.0
+  }
+]

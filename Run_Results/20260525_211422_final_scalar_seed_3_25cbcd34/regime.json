@@ -1,0 +1,10 @@
+{
+  "algorithm": "genetic_algorithm",
+  "training_regime": "curriculum",
+  "map_evaluation": "all_active_curriculum_maps",
+  "controller": "real_valued_recurrent_controller_with_gated_sensors_and_memory",
+  "policy_variant": "deterministic_argmax_action_selection",
+  "sensor_variant": "obstacle_goal_opening_passage_sensors",
+  "objectives": null,
+  "objective_directions": null
+}

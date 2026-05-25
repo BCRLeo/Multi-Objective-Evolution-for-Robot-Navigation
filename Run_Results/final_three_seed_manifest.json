@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "scalar_run_dirs": [
+    "Run_Results/20260525_194353_final_scalar_seed_1_bc936d83",
+    "Run_Results/20260525_202907_final_scalar_seed_2_3b2ce851",
+    "Run_Results/20260525_211422_final_scalar_seed_3_25cbcd34"
+  ],
+  "moea_run_dirs": [
+    "Run_Results/20260525_200503_final_moea_seed_1_1a4ceae8",
+    "Run_Results/20260525_205345_final_moea_seed_2_b6375930",
+    "Run_Results/20260525_214105_final_moea_seed_3_7d739352"
+  ],
+  "completed_runs": [
+    {
+      "method": "scalar",
+      "seed": 1,
+      "run_dir": "Run_Results/20260525_194353_final_scalar_seed_1_bc936d83"
+    },
+    {
+      "method": "moea",
+      "seed": 1,
+      "run_dir": "Run_Results/20260525_200503_final_moea_seed_1_1a4ceae8"
+    },
+    {
+      "method": "scalar",
+      "seed": 2,
+      "run_dir": "Run_Results/20260525_202907_final_scalar_seed_2_3b2ce851"
+    },
+    {
+      "method": "moea",
+      "seed": 2,
+      "run_dir": "Run_Results/20260525_205345_final_moea_seed_2_b6375930"
+    },
+    {
+      "method": "scalar",
+      "seed": 3,
+      "run_dir": "Run_Results/20260525_211422_final_scalar_seed_3_25cbcd34"
+    },
+    {
+      "method": "moea",
+      "seed": 3,
+      "run_dir": "Run_Results/20260525_214105_final_moea_seed_3_7d739352"
+    }
+  ],
+  "parameters": {
+    "population_size": 80,
+    "scalar_generations": 606,
+    "moea_generations": 500,
+    "mutation_rate": 0.25,
+    "crossover_rate": 0.6,
+    "tournament_size": 3,
+    "scalar_evaluation_workers": 3,
+    "moea_evaluation_workers": 3
+  }
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "population_index": 0,
+    "navigation_performance": 524.4715737087294,
+    "safety_cost": 10898.522568447548,
+    "efficiency_cost": 273757.4123009984,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 1,
+    "navigation_performance": 576.1688010209155,
+    "safety_cost": 22088.407610478702,
+    "efficiency_cost": 135306.94875118707,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 2,
+    "navigation_performance": 671.0711162618571,
+    "safety_cost": 10255.898213220233,
+    "efficiency_cost": 9238153081786318.0,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 3,
+    "navigation_performance": 417.0622608919765,
+    "safety_cost": 12790.345672580193,
+    "efficiency_cost": 865.9714680772927,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 4,
+    "navigation_performance": 457.4460562888492,
+    "safety_cost": 12680.028720080716,
+    "efficiency_cost": 135160.45271982276,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 5,
+    "navigation_performance": 493.81856872711575,
+    "safety_cost": 21833.311232822838,
+    "efficiency_cost": 2454285.4746593013,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 6,
+    "navigation_performance": 348.22696757439905,
+    "safety_cost": 22250.982955086245,
+    "efficiency_cost": 1.609513265483764e+57,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 7,
+    "navigation_performance": 434.2003389284633,
+    "safety_cost": 25336.043257147772,
+    "efficiency_cost": 956.6910862443287,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 8,
+    "navigation_performance": 422.1807563777633,
+    "safety_cost": 15245.343050084644,
+    "efficiency_cost": 34415580.38229615,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 9,
+    "navigation_performance": 360.35715601268214,
+    "safety_cost": 15531.835673659793,
+    "efficiency_cost": 67988.42491406904,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 10,
+    "navigation_performance": 353.5443056074431,
+    "safety_cost": 13118.951203782946,
+    "efficiency_cost": 803.879510283017,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 11,
+    "navigation_performance": 565.6949332852332,
+    "safety_cost": 10742.73191594169,
+    "efficiency_cost": 3.698869886262632e+16,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 12,
+    "navigation_performance": 361.4642052743338,
+    "safety_cost": 12891.759591885871,
+    "efficiency_cost": 288692288379433.1,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 13,
+    "navigation_performance": 526.7935533295896,
+    "safety_cost": 12554.862089109683,
+    "efficiency_cost": 36086535476445.54,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 14,
+    "navigation_performance": 468.2869220338175,
+    "safety_cost": 11702.295068642554,
+    "efficiency_cost": 2.47984783510806e+24,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 15,
+    "navigation_performance": 550.4588921512495,
+    "safety_cost": 11312.522621200016,
+    "efficiency_cost": 728.5718964048349,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 16,
+    "navigation_performance": 481.9680655525019,
+    "safety_cost": 12218.040714921672,
+    "efficiency_cost": 4619076543044441.0,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 17,
+    "navigation_performance": 481.88289150305894,
+    "safety_cost": 14259.948650951437,
+    "efficiency_cost": 553730603.4052835,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 18,
+    "navigation_performance": 488.3848505300596,
+    "safety_cost": 20347.346094843957,
+    "efficiency_cost": 269803.8212436225,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 19,
+    "navigation_performance": 455.52264768469894,
+    "safety_cost": 20214.28927569896,
+    "efficiency_cost": 77434160.9559631,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 20,
+    "navigation_performance": 449.2885101062468,
+    "safety_cost": 10966.813360421786,
+    "efficiency_cost": 722.6912654016652,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 21,
+    "navigation_performance": 378.45329815351977,
+    "safety_cost": 16791.211718853454,
+    "efficiency_cost": 1.9647378729049855e+53,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 22,
+    "navigation_performance": 387.5607210418975,
+    "safety_cost": 13183.316324119252,
+    "efficiency_cost": 775.5683989309251,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 23,
+    "navigation_performance": 350.62655441211547,
+    "safety_cost": 24413.52069986129,
+    "efficiency_cost": 981.0103936528848,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 24,
+    "navigation_performance": 356.43681807220486,
+    "safety_cost": 17666.61381064293,
+    "efficiency_cost": 824.9830641864073,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 25,
+    "navigation_performance": 416.7590177270777,
+    "safety_cost": 20036.64094753989,
+    "efficiency_cost": 4619076540893661.0,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 26,
+    "navigation_performance": 383.41737301539956,
+    "safety_cost": 15582.162019707053,
+    "efficiency_cost": 288692283806597.75,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 27,
+    "navigation_performance": 388.6631847110299,
+    "safety_cost": 14221.443167284839,
+    "efficiency_cost": 4302618.848333554,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 28,
+    "navigation_performance": 372.950960934537,
+    "safety_cost": 24411.483998970856,
+    "efficiency_cost": 939.1075989019548,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 29,
+    "navigation_performance": 327.95714246564404,
+    "safety_cost": 13017.70629061812,
+    "efficiency_cost": 1101274503.8606825,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 30,
+    "navigation_performance": 392.4972000172823,
+    "safety_cost": 13868.512773900022,
+    "efficiency_cost": 752.1778201545588,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 31,
+    "navigation_performance": 379.1306102283239,
+    "safety_cost": 17801.930767138754,
+    "efficiency_cost": 862.2245630698892,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 32,
+    "navigation_performance": 347.763696666874,
+    "safety_cost": 12840.097461660922,
+    "efficiency_cost": 769.1228475299451,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 33,
+    "navigation_performance": 332.69700324142326,
+    "safety_cost": 15019.981821606065,
+    "efficiency_cost": 783.7100254083739,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 34,
+    "navigation_performance": 455.11314105290194,
+    "safety_cost": 11304.595331949062,
+    "efficiency_cost": 281930360956.6253,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 35,
+    "navigation_performance": 405.11788076689703,
+    "safety_cost": 20464.028594002688,
+    "efficiency_cost": 72173070952298.1,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 36,
+    "navigation_performance": 387.599899799009,
+    "safety_cost": 16638.689914805786,
+    "efficiency_cost": 808.806039130654,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 37,
+    "navigation_performance": 371.1802790838346,
+    "safety_cost": 13453.144090913785,
+    "efficiency_cost": 9238153081786392.0,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 38,
+    "navigation_performance": 423.2429676401628,
+    "safety_cost": 11533.324036957512,
+    "efficiency_cost": 4571411.456292898,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 39,
+    "navigation_performance": 443.5149102706401,
+    "safety_cost": 13804.077734363573,
+    "efficiency_cost": 34353.99664254579,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 40,
+    "navigation_performance": 396.53865738313584,
+    "safety_cost": 15397.528839502032,
+    "efficiency_cost": 814.587308159696,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 41,
+    "navigation_performance": 317.3462269115294,
+    "safety_cost": 13293.957183649107,
+    "efficiency_cost": 774.6106165010054,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 42,
+    "navigation_performance": 376.69358516769347,
+    "safety_cost": 20474.72807926026,
+    "efficiency_cost": 68159.86191212283,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 43,
+    "navigation_performance": 389.9042738923491,
+    "safety_cost": 12489.032990948519,
+    "efficiency_cost": 72173070952204.05,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 44,
+    "navigation_performance": 368.7789201321091,
+    "safety_cost": 14923.583426861385,
+    "efficiency_cost": 1.9647378729049855e+53,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 45,
+    "navigation_performance": 385.8963423603931,
+    "safety_cost": 14779.570939654708,
+    "efficiency_cost": 820.1182792055237,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 46,
+    "navigation_performance": 311.1300550240177,
+    "safety_cost": 26338.32706217477,
+    "efficiency_cost": 1009.3307516441541,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 47,
+    "navigation_performance": 402.691761031099,
+    "safety_cost": 12164.11380476999,
+    "efficiency_cost": 2.3649671977473116e+18,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 48,
+    "navigation_performance": 391.09310712254154,
+    "safety_cost": 12658.941551222428,
+    "efficiency_cost": 38717428.36599385,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 49,
+    "navigation_performance": 419.65266246186593,
+    "safety_cost": 11797.464495233422,
+    "efficiency_cost": 4302547.758436882,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 50,
+    "navigation_performance": 357.01181487658675,
+    "safety_cost": 13156.488554388856,
+    "efficiency_cost": 783.3878280563375,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 51,
+    "navigation_performance": 413.84629957776775,
+    "safety_cost": 12016.562969785671,
+    "efficiency_cost": 17620379345.441467,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 52,
+    "navigation_performance": 432.5345083237744,
+    "safety_cost": 14491.254367425223,
+    "efficiency_cost": 718.380704102891,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 53,
+    "navigation_performance": 361.48464146491426,
+    "safety_cost": 18067.938925460065,
+    "efficiency_cost": 845.2739092118043,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 54,
+    "navigation_performance": 329.29335589531945,
+    "safety_cost": 15227.439415658362,
+    "efficiency_cost": 812.2138390809715,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 55,
+    "navigation_performance": 367.0003898039673,
+    "safety_cost": 13100.243972348422,
+    "efficiency_cost": 816.8665144478821,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 56,
+    "navigation_performance": 323.29519402661066,
+    "safety_cost": 23240.393101315098,
+    "efficiency_cost": 1.609513265483764e+57,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 57,
+    "navigation_performance": 347.84674258445636,
+    "safety_cost": 24763.925523424732,
+    "efficiency_cost": 908.9095477651706,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 58,
+    "navigation_performance": 417.97630372085354,
+    "safety_cost": 11840.029165310923,
+    "efficiency_cost": 36086535476424.02,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 59,
+    "navigation_performance": 333.41575882730297,
+    "safety_cost": 13269.838246813917,
+    "efficiency_cost": 136313.40818583415,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 60,
+    "navigation_performance": 368.5640954157831,
+    "safety_cost": 12577.357518160503,
+    "efficiency_cost": 1.8476306163572136e+16,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 61,
+    "navigation_performance": 369.43803926078874,
+    "safety_cost": 17849.470586930813,
+    "efficiency_cost": 849.3615861821887,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 62,
+    "navigation_performance": 362.6089444518183,
+    "safety_cost": 20436.836858591912,
+    "efficiency_cost": 910.2338950066263,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 63,
+    "navigation_performance": 460.00520313557456,
+    "safety_cost": 11530.475384963545,
+    "efficiency_cost": 72177476046805.48,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 64,
+    "navigation_performance": 426.76502531781614,
+    "safety_cost": 13084.822462360511,
+    "efficiency_cost": 2842.06708499972,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 65,
+    "navigation_performance": 390.36377775892436,
+    "safety_cost": 14169.808415927979,
+    "efficiency_cost": 275319177.7837406,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 66,
+    "navigation_performance": 412.45949462164776,
+    "safety_cost": 16080.472789016245,
+    "efficiency_cost": 1.8476306163572064e+16,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 67,
+    "navigation_performance": 385.3264808816289,
+    "safety_cost": 17554.463799917616,
+    "efficiency_cost": 1.227961170565616e+52,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 68,
+    "navigation_performance": 388.28351893941846,
+    "safety_cost": 14339.497048647534,
+    "efficiency_cost": 743.9322113130531,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 69,
+    "navigation_performance": 352.219392954503,
+    "safety_cost": 16945.96820637138,
+    "efficiency_cost": 146150.8517364408,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 70,
+    "navigation_performance": 384.5770780353006,
+    "safety_cost": 24715.088457924638,
+    "efficiency_cost": 9238153081786610.0,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 71,
+    "navigation_performance": 334.48829766064614,
+    "safety_cost": 15336.306661120661,
+    "efficiency_cost": 17620379516.30414,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 72,
+    "navigation_performance": 388.4153964081609,
+    "safety_cost": 13651.21329066292,
+    "efficiency_cost": 766.8148370284407,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 73,
+    "navigation_performance": 387.6712022344588,
+    "safety_cost": 12424.814458406161,
+    "efficiency_cost": 726.354595950759,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 74,
+    "navigation_performance": 342.8130723411019,
+    "safety_cost": 13091.532795994139,
+    "efficiency_cost": 34349.47793624397,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 75,
+    "navigation_performance": 352.54313750877566,
+    "safety_cost": 31447.692410007072,
+    "efficiency_cost": 1121.4517072828146,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 76,
+    "navigation_performance": 376.1273654226975,
+    "safety_cost": 19742.554096965807,
+    "efficiency_cost": 135280.1252396391,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 77,
+    "navigation_performance": 374.6665600573583,
+    "safety_cost": 18865.929379023928,
+    "efficiency_cost": 873.1449619713295,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 78,
+    "navigation_performance": 388.7479315319415,
+    "safety_cost": 15094.108174982839,
+    "efficiency_cost": 9238153081786410.0,
+    "complexity_cost": 0.0
+  },
+  {
+    "population_index": 79,
+    "navigation_performance": 344.74094317181084,
+    "safety_cost": 20041.193411142114,
+    "efficiency_cost": 1.549904896941832e+23,
+    "complexity_cost": 0.0
+  }
+]

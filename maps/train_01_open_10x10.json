@@ -1,0 +1,33 @@
+{
+  "format": "grid_world_map_v1",
+  "width": 10,
+  "height": 10,
+  "start": {
+    "x": 0,
+    "y": 0
+  },
+  "goal": {
+    "x": 9,
+    "y": 9
+  },
+  "obstacles": [
+    {
+      "x": 3,
+      "y": 3
+    },
+    {
+      "x": 3,
+      "y": 4
+    },
+    {
+      "x": 6,
+      "y": 5
+    },
+    {
+      "x": 6,
+      "y": 6
+    }
+  ],
+  "max_steps": 200,
+  "name": "train_01_open_10x10"
+}
